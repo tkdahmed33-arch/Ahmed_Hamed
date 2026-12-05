@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Ahmed Hamed | Payroll &amp; HR Specialist, Cairo</title>
-<meta name="description" content="Payroll & HR specialist in Cairo. End-to-end monthly payroll for a large workforce, audited line by line.">
+<title>Ahmed Hamed | Payroll Operations &amp; Control, Cairo</title>
+<meta name="description" content="Payroll operations & control specialist in Cairo. Payroll isn't just calculated. It's controlled.">
 <meta name="color-scheme" content="light dark">
 <meta name="theme-color" content="#E8EBF5" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#04050A" media="(prefers-color-scheme: dark)">
@@ -118,13 +118,14 @@ button{font:inherit;color:inherit;cursor:pointer}
 html[lang="ar"] *{letter-spacing:0 !important}
 html[lang="ar"] .lede,html[lang="ar"] .sec-head p,html[lang="ar"] .stage p,html[lang="ar"] .job li,
 html[lang="ar"] .card li,html[lang="ar"] .cred li,html[lang="ar"] .cred small,html[lang="ar"] .contact .lead,
-html[lang="ar"] .orbit-cap{font-weight:400}
+html[lang="ar"] .orbit-cap,html[lang="ar"] .intro,html[lang="ar"] .proj dd,html[lang="ar"] .keys li{font-weight:400}
 html[lang="ar"] h1,html[lang="ar"] h2,html[lang="ar"] h3{text-wrap:balance}
 
 /* light theme: sturdier weights for clarity */
 :root[data-theme="light"] .lede,:root[data-theme="light"] .sec-head p,:root[data-theme="light"] .stage p,
 :root[data-theme="light"] .job li,:root[data-theme="light"] .card li,:root[data-theme="light"] .cred li,
-:root[data-theme="light"] .cred small,:root[data-theme="light"] .contact .lead{font-weight:400}
+:root[data-theme="light"] .cred small,:root[data-theme="light"] .contact .lead,
+:root[data-theme="light"] .intro,:root[data-theme="light"] .proj dd,:root[data-theme="light"] .keys li{font-weight:400}
 :root[data-theme="light"] h1.name,:root[data-theme="light"] .sec-head h2,:root[data-theme="light"] .contact h2,
 :root[data-theme="light"] .tagline,:root[data-theme="light"] .orbit-cap b,:root[data-theme="light"] .sheet a{font-weight:400}
 :root[data-theme="light"] .stat b{font-weight:500}
@@ -145,7 +146,7 @@ header.top.scrolled{background:var(--header-bg);backdrop-filter:blur(18px) satur
 .glyph{display:grid;place-items:center;width:42px;height:42px;border-radius:50%;border:1px solid rgba(var(--gold-rgb),.5);color:var(--ink);box-shadow:0 0 26px -8px rgba(var(--gold-rgb),.6),inset 0 0 14px -8px rgba(var(--gold-rgb),.6);transition:transform .8s var(--ease),box-shadow .6s}
 .glyph svg{width:28px;height:28px;overflow:visible}
 .mark:hover .glyph{transform:rotate(-24deg);box-shadow:0 0 34px -4px rgba(var(--gold-rgb),.75),inset 0 0 16px -4px rgba(var(--gold-rgb),.8)}
-.nav{display:flex;gap:34px;font-size:.9rem}
+.nav{display:flex;gap:30px;font-size:.9rem}
 .nav a{position:relative;color:var(--mut);text-decoration:none;padding-block:8px;transition:color .3s}
 .nav a::after{content:"";position:absolute;inset-inline:0;bottom:2px;height:1px;background:linear-gradient(90deg,var(--gold),transparent);transform:scaleX(0);transform-origin:left;transition:transform .5s var(--ease)}
 html[dir="rtl"] .nav a::after{transform-origin:right;background:linear-gradient(270deg,var(--gold),transparent)}
@@ -173,10 +174,10 @@ html[dir="rtl"] .nav a::after{transform-origin:right;background:linear-gradient(
   background:rgba(var(--bg-rgb),.94);backdrop-filter:blur(22px) saturate(1.3);-webkit-backdrop-filter:blur(22px) saturate(1.3);
   opacity:0;visibility:hidden;transition:opacity .35s,visibility 0s .35s}
 .sheet.open{opacity:1;visibility:visible;transition:opacity .35s}
-.sheet a{display:block;padding:14px 0;border-bottom:1px solid var(--edge2);text-decoration:none;font-family:var(--serif);font-weight:300;font-size:clamp(2rem,9vw,2.8rem);line-height:1.2;transform:translateY(14px);opacity:0;transition:transform .6s var(--ease),opacity .6s}
-html[lang="ar"] .sheet a{font-family:var(--ar-serif);font-weight:700;font-size:clamp(1.8rem,8vw,2.4rem)}
+.sheet a{display:block;padding:12px 0;border-bottom:1px solid var(--edge2);text-decoration:none;font-family:var(--serif);font-weight:300;font-size:clamp(1.9rem,8.5vw,2.6rem);line-height:1.2;transform:translateY(14px);opacity:0;transition:transform .6s var(--ease),opacity .6s}
+html[lang="ar"] .sheet a{font-family:var(--ar-serif);font-weight:700;font-size:clamp(1.7rem,7.6vw,2.3rem)}
 .sheet.open a{transform:none;opacity:1}
-.sheet.open a:nth-child(2){transition-delay:.05s}.sheet.open a:nth-child(3){transition-delay:.1s}.sheet.open a:nth-child(4){transition-delay:.15s}
+.sheet.open a:nth-child(2){transition-delay:.05s}.sheet.open a:nth-child(3){transition-delay:.1s}.sheet.open a:nth-child(4){transition-delay:.15s}.sheet.open a:nth-child(5){transition-delay:.2s}.sheet.open a:nth-child(6){transition-delay:.25s}
 .sheet a:active{color:var(--gold2)}
 .sheet-close{position:absolute;top:calc(env(safe-area-inset-top,0px) + 12px);inset-inline-end:clamp(22px,5vw,56px)}
 body.menu-open{overflow:hidden}
@@ -257,7 +258,6 @@ html[lang="ar"] .stat b{font-family:var(--ar-serif);font-weight:700;line-height:
   html[lang="ar"] .stat b{font-size:1.35rem}
   .stat span{font-size:.9rem;max-width:none}
 }
-}
 
 /* ---------- sections ---------- */
 .sec{padding-block:clamp(56px,10vw,150px)}
@@ -300,6 +300,8 @@ html[lang="ar"] .job h3{font-family:var(--ar-serif);font-weight:700;line-height:
 .job ul{margin:0;padding:0;list-style:none;max-width:46em}
 .job li{position:relative;padding-inline-start:26px;margin-bottom:12px;color:var(--body);font-weight:300;font-size:1rem}
 .job li::before{content:"";position:absolute;inset-inline-start:2px;top:.85em;width:5px;height:5px;border-radius:50%;background:rgb(var(--gold-rgb));opacity:.85}
+.intro{margin:0 0 22px;max-width:46em;color:var(--body);font-weight:300;font-size:1.04rem;font-style:italic}
+html[lang="ar"] .intro{font-style:normal}
 
 /* skills */
 .skills{display:grid;grid-template-columns:1fr 1fr;gap:22px}
@@ -328,6 +330,36 @@ html[lang="ar"] .card h3{font-family:var(--ar-serif);font-weight:700;line-height
   .job h3{font-size:1.65rem}
   .creds{gap:34px}
 }
+
+/* projects + key lists */
+.proj h3{margin:0 0 4px}
+.proj .tag{margin:0 0 18px;color:var(--gold);font-weight:600;font-size:.86rem;letter-spacing:.03em}
+.proj dl{margin:0}
+.proj dt{margin:16px 0 4px;font-family:var(--mono);font-size:.74rem;letter-spacing:.08em;text-transform:uppercase;color:var(--gold2)}
+html[lang="ar"] .proj dt{font-family:var(--ar-sans);text-transform:none;font-size:.9rem;font-weight:600}
+.proj dd{margin:0;color:var(--body);font-weight:300;font-size:.98rem}
+.proj .chips{margin-top:18px}
+.keys{list-style:none;margin:0;padding:0;columns:2;column-gap:40px}
+.card .keys li,.keys li{break-inside:avoid;padding:12px 0;border-bottom:1px solid var(--edge2);color:var(--body);font-weight:300;font-size:.98rem}
+.card .keys li:last-child{border-bottom:1px solid var(--edge2);padding-bottom:12px}
+@media (max-width:720px){.keys{columns:1}}
+
+.card p.brief{margin:0;max-width:52em;color:var(--body);font-weight:300;font-size:1rem}
+html[lang="ar"] .card p.brief,:root[data-theme="light"] .card p.brief{font-weight:400}
+/* floating phone gallery */
+.phone{display:flex;flex-direction:column;align-items:center;margin:34px auto 6px;direction:ltr}
+.phone[hidden]{display:none}
+.phone-body{position:relative;width:min(210px,62vw);aspect-ratio:9/19;padding:8px;border-radius:36px;background:linear-gradient(160deg,#2c2c3a,#0b0b12);
+  box-shadow:0 0 0 1px rgba(255,255,255,.14) inset,0 34px 60px -22px rgba(0,0,0,.6),0 0 70px -12px rgba(var(--gold-rgb),.5);animation:fly 6s ease-in-out infinite}
+.phone-body::before{content:"";position:absolute;top:15px;left:50%;width:54px;height:13px;border-radius:99px;background:#05050a;transform:translateX(-50%);z-index:3}
+@keyframes fly{0%,100%{transform:translateY(0) rotate(-1.5deg)}50%{transform:translateY(-14px) rotate(1.5deg)}}
+.screen{position:relative;width:100%;height:100%;border-radius:29px;overflow:hidden;background:#101018;touch-action:pan-y;cursor:grab}
+.slides{display:flex;height:100%;transition:transform .7s var(--ease)}
+.slides img{flex:0 0 100%;width:100%;height:100%;object-fit:cover;object-position:top;user-select:none;-webkit-user-drag:none}
+.dots{display:flex;gap:9px;margin-top:28px}
+.dots button{width:9px;height:9px;padding:0;border:0;border-radius:99px;background:rgba(var(--fg),.28);transition:width .4s var(--ease),background .3s}
+.dots button[aria-current="true"]{width:24px;background:rgb(var(--gold-rgb))}
+@media (prefers-reduced-motion:reduce){.phone-body{animation:none}}
 
 /* credentials */
 .creds{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(28px,4vw,60px)}
@@ -417,6 +449,7 @@ html[dir="rtl"] .pill:hover .pill-arrow{transform:scaleX(-1) translateX(4px)}
     <nav class="nav" aria-label="Sections">
       <a href="#approach" data-i18n="nav_how">Approach</a>
       <a href="#experience" data-i18n="nav_exp">Experience</a>
+      <a href="#systems" data-i18n="nav_sys">Systems</a>
       <a href="#skills" data-i18n="nav_skills">Skills</a>
       <a href="#contact" data-i18n="nav_contact">Contact</a>
     </nav>
@@ -439,6 +472,7 @@ html[dir="rtl"] .pill:hover .pill-arrow{transform:scaleX(-1) translateX(4px)}
   </button>
   <a href="#approach" data-i18n="nav_how">Approach</a>
   <a href="#experience" data-i18n="nav_exp">Experience</a>
+  <a href="#systems" data-i18n="nav_sys">Systems</a>
   <a href="#skills" data-i18n="nav_skills">Skills</a>
   <a href="#contact" data-i18n="nav_contact">Contact</a>
 </nav>
@@ -451,36 +485,55 @@ html[dir="rtl"] .pill:hover .pill-arrow{transform:scaleX(-1) translateX(4px)}
     <div class="orbit-cap" aria-hidden="true"><b data-i18n="orb_t">Payroll at Scale</b><span data-i18n="orb_cap">Managing monthly payroll for a large workforce</span></div>
     <div class="shell">
       <div class="hero-text">
-        <p class="who" data-i18n="who">Payroll &amp; HR Specialist, Cairo</p>
+        <p class="who" data-i18n="who">Payroll Operations &amp; Control · Cairo</p>
         <h1 class="name"><span class="l1" data-i18n="first">Ahmed</span><span class="l2" data-i18n="last">Hamed</span></h1>
-        <p class="tagline" data-i18n="h1">Every salary accounted for.</p>
-        <p class="lede" data-i18n="lede">I run end-to-end monthly payroll for a large workforce: salaries, overtime, allowances, deductions and social insurance, audited line by line and aligned with Egyptian labor law.</p>
+        <p class="tagline" data-i18n="h1">Payroll isn't just calculated. It's controlled.</p>
+        <p class="lede" data-i18n="lede">I turn complex payroll operations into accurate, controlled, and reliable financial processes: from attendance and payroll data to financial reconciliation and compliance, aligned with Egyptian labor law.</p>
         <div class="cta">
           <a class="btn gold" href="mailto:ahmed_hc@outlook.com"><span data-i18n="cta_mail">Get in touch</span><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
           <a class="btn line" href="https://wa.me/201018895912" target="_blank" rel="noopener"><span data-i18n="cta_wa">WhatsApp</span></a>
         </div>
         <div class="stats">
-          <div class="stat"><b data-i18n="st1_t">Payroll at Scale</b><span data-i18n="st1">Managing payroll for a large workforce</span></div>
-          <div class="stat"><b data-i18n="st2_t">5+ Years</b><span data-i18n="st2">HR experience</span></div>
-          <div class="stat"><b data-i18n="st3_t">Specialized Training</b><span data-i18n="st3">HR, payroll &amp; labor law</span></div>
+          <div class="stat"><b data-i18n="st1_t">500 Employees</b><span data-i18n="st1">Monthly payroll operation I manage</span></div>
+          <div class="stat"><b data-i18n="st2_t">EGP 3.25M</b><span data-i18n="st2">Monthly payroll value processed</span></div>
+          <div class="stat"><b data-i18n="st3_t">5+ Years</b><span data-i18n="st3">HR &amp; payroll experience</span></div>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- APPROACH -->
+  <!-- APPROACH: PAYROLL INTELLIGENCE -->
   <section class="sec" id="approach">
     <div class="shell">
       <div class="sec-head reveal">
-        <h2 data-i18n="how_h">Precision, in four stages</h2>
-        <p data-i18n="how_p">Every payroll cycle follows the same disciplined path, backed by a documented track record of cutting payroll errors through structured auditing and reconciliation.</p>
+        <h2 data-i18n="how_h">Payroll Intelligence</h2>
+        <p data-i18n="how_p">Four problems every payroll cycle has to solve, and how I control each one.</p>
       </div>
       <ol class="stages">
-        <li class="stage reveal"><span class="node" aria-hidden="true"></span><h3 data-i18n="s1_t">Collect</h3><p data-i18n="s1_d">Attendance, overtime and allowances brought together as clean inputs.</p></li>
-        <li class="stage reveal" style="--d:.1s"><span class="node" aria-hidden="true"></span><h3 data-i18n="s2_t">Calculate</h3><p data-i18n="s2_d">Salaries, deductions and social insurance contributions.</p></li>
-        <li class="stage reveal" style="--d:.2s"><span class="node" aria-hidden="true"></span><h3 data-i18n="s3_t">Audit and reconcile</h3><p data-i18n="s3_d">Each salary checked for accuracy, labor law compliance and internal pay fairness.</p></li>
-        <li class="stage reveal" style="--d:.3s"><span class="node" aria-hidden="true"></span><h3 data-i18n="s4_t">Report</h3><p data-i18n="s4_d">Payroll, headcount and attendance reports management can act on.</p></li>
+        <li class="stage reveal"><span class="node" aria-hidden="true"></span><h3 data-i18n="s1_t">Data Integrity</h3><p data-i18n="s1_d">Attendance, overtime and allowances turned into accurate, reviewable data.</p></li>
+        <li class="stage reveal" style="--d:.1s"><span class="node" aria-hidden="true"></span><h3 data-i18n="s2_t">Financial Accuracy</h3><p data-i18n="s2_d">Wages, deductions and social insurance calculated and validated.</p></li>
+        <li class="stage reveal" style="--d:.2s"><span class="node" aria-hidden="true"></span><h3 data-i18n="s3_t">Payroll Control</h3><p data-i18n="s3_d">Discrepancies and variances caught and reviewed before the cycle is approved.</p></li>
+        <li class="stage reveal" style="--d:.3s"><span class="node" aria-hidden="true"></span><h3 data-i18n="s4_t">Management Insight</h3><p data-i18n="s4_d">Payroll data turned into reports that explain cost and support decisions.</p></li>
       </ol>
+    </div>
+  </section>
+
+  <!-- COMPLEXITY -->
+  <section class="sec" id="complexity" style="padding-top:0">
+    <div class="shell">
+      <div class="sec-head reveal">
+        <h2 data-i18n="cx_h">The Complexity Behind Payroll</h2>
+        <p data-i18n="cx_p">The scale and moving parts of the operation I am responsible for every month.</p>
+      </div>
+      <div class="card glass wide reveal">
+        <ul class="keys">
+          <li data-i18n="cx_1">Workforce payroll operations</li>
+          <li data-i18n="cx_2">Multiple payroll variables and compensation structures</li>
+          <li data-i18n="cx_3">Attendance and overtime reconciliation</li>
+          <li data-i18n="cx_4">Statutory deductions and social insurance</li>
+          <li data-i18n="cx_5">Monthly financial validation and reporting</li>
+        </ul>
+      </div>
     </div>
   </section>
 
@@ -489,35 +542,9 @@ html[dir="rtl"] .pill:hover .pill-arrow{transform:scaleX(-1) translateX(4px)}
     <div class="shell">
       <div class="sec-head reveal">
         <h2 data-i18n="exp_h">Experience</h2>
-        <p data-i18n="exp_p">From attendance inputs to owning the full monthly payroll.</p>
+        <p data-i18n="exp_p">From supporting payroll to owning the full monthly payroll cycle.</p>
       </div>
       <div class="jobs">
-        <article class="job reveal">
-          <p class="when"><span class="num" data-i18n="j1_when">Jan 2024 – Present</span><span class="cur" data-i18n="cur">Current</span></p>
-          <h3 data-i18n="j1_role">Payroll &amp; HR Specialist</h3>
-          <p class="co">Akher Saa</p>
-          <ul>
-            <li data-i18n="j1_1">Process end-to-end monthly payroll for a large workforce: salary calculation, overtime, deductions, allowances and attendance inputs.</li>
-            <li data-i18n="j1_2">Strengthen audit and reconciliation procedures so every payroll cycle stays accurate.</li>
-            <li data-i18n="j1_3">Review and validate social insurance contribution rates and deductions for accuracy and compliance.</li>
-            <li data-i18n="j1_4">Audit employee salaries every cycle for accuracy, labor law compliance and internal pay fairness.</li>
-            <li data-i18n="j1_5">Analyze payroll data and HR metrics, and prepare payroll, headcount and attendance reports for management.</li>
-            <li data-i18n="j1_6">Work with management on salary reviews, adjustments and internal approvals.</li>
-            <li data-i18n="j1_7">Support recruitment: manpower planning, screening, interviews and hiring.</li>
-          </ul>
-        </article>
-        <article class="job reveal">
-          <p class="when"><span class="num" data-i18n="j2_when">Jan 2022 – Jan 2024</span></p>
-          <h3 data-i18n="j2_role">HR Generalist, Payroll &amp; Attendance Inputs</h3>
-          <p class="co">Kasr Napoli Co.</p>
-          <ul>
-            <li data-i18n="j2_1">Handled monthly payroll inputs, attendance data and HR reports.</li>
-            <li data-i18n="j2_2">Prepared employment contracts in line with labor law.</li>
-            <li data-i18n="j2_3">Maintained employee files, HR records and databases.</li>
-            <li data-i18n="j2_4">Ran the full recruitment cycle: job posting, screening, interviews and hiring.</li>
-            <li data-i18n="j2_5">Coordinated training and development and resolved employee issues.</li>
-          </ul>
-        </article>
         <article class="job reveal">
           <p class="when"><span class="num" data-i18n="j3_when">Aug 2021 – Jan 2022</span></p>
           <h3 data-i18n="j3_role">HR Generalist</h3>
@@ -529,6 +556,75 @@ html[dir="rtl"] .pill:hover .pill-arrow{transform:scaleX(-1) translateX(4px)}
             <li data-i18n="j3_4">Maintained personnel records and supported recruitment and onboarding.</li>
           </ul>
         </article>
+        <article class="job reveal">
+          <p class="when"><span class="num" data-i18n="j2_when">Jan 2022 – Jan 2024</span></p>
+          <h3 data-i18n="j2_role">HR Generalist, Payroll &amp; Attendance</h3>
+          <p class="co">Kasr Napoli Co.</p>
+          <ul>
+            <li data-i18n="j2_1">Supported monthly payroll processing, attendance follow-up and HR reporting.</li>
+            <li data-i18n="j2_2">Prepared employment contracts in line with labor law.</li>
+            <li data-i18n="j2_3">Maintained employee files, HR records and databases.</li>
+            <li data-i18n="j2_4">Ran the full recruitment cycle: job posting, screening, interviews and hiring.</li>
+            <li data-i18n="j2_5">Coordinated training and development and resolved employee issues.</li>
+          </ul>
+        </article>
+        <article class="job reveal">
+          <p class="when"><span class="num" data-i18n="j1_when">Jan 2024 – Present</span><span class="cur" data-i18n="cur">Current</span></p>
+          <h3 data-i18n="j1_role">Payroll &amp; HR Specialist</h3>
+          <p class="co">Akher Saa</p>
+          <p class="intro" data-i18n="j1_intro">Responsible for the integrity of the monthly payroll cycle, connecting workforce data, attendance records, compensation components, statutory deductions and financial validation into one controlled payroll operation.</p>
+          <ul>
+            <li data-i18n="j1_1">Process end-to-end monthly payroll for a large workforce: salaries, overtime, deductions, allowances and attendance data.</li>
+            <li data-i18n="j1_2">Audit and reconcile every cycle, including social insurance rates, labor law compliance and internal pay fairness.</li>
+            <li data-i18n="j1_5">Prepare payroll, headcount and attendance reports that management uses for cost and decision-making.</li>
+            <li data-i18n="j1_6">Work with management on salary reviews, adjustments and approvals, and support recruitment and manpower planning.</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- HR SYSTEMS & AUTOMATION -->
+  <section class="sec" id="systems">
+    <div class="shell">
+      <div class="sec-head reveal">
+        <h2 data-i18n="sy_h">HR Systems &amp; Automation</h2>
+        <p data-i18n="sy_p">I don't just manage HR operations. I build systems that make them work better.</p>
+      </div>
+      <div class="skills">
+        <article class="card glass proj reveal">
+          <h3 data-i18n="p1_t">Digital Leave Management System</h3>
+          <p class="tag" data-i18n="p1_tag">Business Process Automation</p>
+          <dl>
+            <dt data-i18n="l_ch">The Challenge</dt><dd data-i18n="p1_ch">Leave requests and approvals ran on paper.</dd>
+            <dt data-i18n="l_so">The Solution</dt><dd data-i18n="p1_so">A mobile app where employees submit leave requests and follow approvals.</dd>
+            <dt data-i18n="l_im">The Impact</dt><dd data-i18n="p1_im">Paper forms replaced by a digital workflow with clear tracking of every request.</dd>
+            <dt data-i18n="l_te">Technology</dt><dd data-i18n="p1_te">Mobile application</dd>
+          </dl>
+          <div class="chips"><span class="chip">Employee Self-Service</span><span class="chip">Approval Workflow</span><span class="chip">Leave Tracking</span></div>
+          <div class="phone" data-phone aria-roledescription="carousel" aria-label="Digital Leave Management System screenshots"><div class="phone-body"><div class="screen"><div class="slides"><img src="images/leave-1.jpg" alt="Digital Leave Management System, screen 1" draggable="false"><img src="images/leave-2.jpg" alt="Digital Leave Management System, screen 2" draggable="false"><img src="images/leave-3.jpg" alt="Digital Leave Management System, screen 3" draggable="false"></div></div></div><div class="dots"></div></div>
+        </article>
+        <article class="card glass proj reveal" style="--d:.1s">
+          <h3 data-i18n="p2_t">Daily Deductions &amp; Penalties System</h3>
+          <p class="tag" data-i18n="p2_tag">HR Operations Digitization</p>
+          <dl>
+            <dt data-i18n="l_ch">The Challenge</dt><dd data-i18n="p2_ch">Daily deductions, penalties and charges were recorded in scattered ways.</dd>
+            <dt data-i18n="l_so">The Solution</dt><dd data-i18n="p2_so">An application that records, reviews and follows up these transactions in one place.</dd>
+            <dt data-i18n="l_im">The Impact</dt><dd data-i18n="p2_im">Scattered procedures became one digital record that is easier to review before payroll.</dd>
+            <dt data-i18n="l_te">Technology</dt><dd data-i18n="p2_te">Application</dd>
+          </dl>
+          <div class="chips"><span class="chip">Daily Transactions</span><span class="chip">Penalties</span><span class="chip">Deductions</span></div>
+          <div class="phone" data-phone aria-roledescription="carousel" aria-label="Daily Deductions and Penalties System screenshots"><div class="phone-body"><div class="screen"><div class="slides"><img src="images/deductions-1.jpg" alt="Daily Deductions and Penalties System, screen 1" draggable="false"><img src="images/deductions-2.jpg" alt="Daily Deductions and Penalties System, screen 2" draggable="false"><img src="images/deductions-3.jpg" alt="Daily Deductions and Penalties System, screen 3" draggable="false"></div></div></div><div class="dots"></div></div>
+        </article>
+        <div class="card glass wide reveal">
+          <h3 data-i18n="bp_h">Beyond Payroll. Into Systems.</h3>
+          <ul class="keys">
+            <li data-i18n="bp_1">Excel tools for managing and reviewing employee and payroll data</li>
+            <li data-i18n="bp_2">Better ways to collect and verify payroll data</li>
+            <li data-i18n="bp_3">Management reports and workforce data analysis</li>
+            <li data-i18n="bp_4">Linking HR operations, payroll systems and business process</li>
+          </ul>
+        </div>
       </div>
     </div>
   </section>
@@ -558,9 +654,7 @@ html[dir="rtl"] .pill:hover .pill-arrow{transform:scaleX(-1) translateX(4px)}
         </div>
         <div class="card glass wide reveal">
           <h3 data-i18n="sk3_h">Advanced Excel</h3>
-          <div class="chips">
-            <span class="chip m">VLOOKUP / XLOOKUP</span><span class="chip m">PivotTables</span><span class="chip m">SUMIFS / COUNTIFS</span><span class="chip m">Nested IF</span><span class="chip m">Conditional Formatting</span><span class="chip m">Data Validation</span><span class="chip m">Macros / VBA</span>
-          </div>
+          <p class="brief" data-i18n="sk3_p">Excel is my daily working tool. I build and maintain workbooks that consolidate attendance, overtime and compensation data, validate it with lookup and conditional logic, and summarize it in pivot-based reports and automated checks that make payroll review faster and more reliable.</p>
         </div>
         <div class="card glass wide reveal">
           <h3 data-i18n="sk4_h">Wider HR</h3>
@@ -632,7 +726,7 @@ html[dir="rtl"] .pill:hover .pill-arrow{transform:scaleX(-1) translateX(4px)}
 <footer class="horizon">
   <div class="shell">
     <span data-i18n="foot">Ahmed Hamed Mohamed. Cairo, Egypt.</span>
-    <span class="num">Ahmed Hamed · HR Specialist</span>
+    <span class="num">Ahmed Hamed · Payroll Operations &amp; Control</span>
   </div>
 </footer>
 
@@ -640,33 +734,34 @@ html[dir="rtl"] .pill:hover .pill-arrow{transform:scaleX(-1) translateX(4px)}
 /* ================= I18N (Arabic: formal, professional register) ================= */
 const AR = {
   mark:"أحمد حامد", first:"أحمد", last:"حامد",
-  nav_how:"المنهجية", nav_exp:"الخبرات", nav_skills:"المهارات", nav_contact:"التواصل",
-  who:"أخصائي رواتب وموارد بشرية، القاهرة",
-  h1:"كل راتب محسوب بدقة.",
-  lede:"أتولّى إدارة دورة الرواتب الشهرية بالكامل لقوة عاملة كبيرة، بدءًا من احتساب الرواتب والعمل الإضافي والبدلات والخصومات، وصولًا إلى التأمينات الاجتماعية، مع مراجعة كل بند ومطابقته لقانون العمل المصري.",
+  nav_how:"المنهجية", nav_exp:"الخبرات", nav_sys:"الأنظمة", nav_skills:"المهارات", nav_contact:"التواصل",
+  who:"عمليات الرواتب والرقابة عليها · القاهرة",
+  h1:"الرواتب لا تُحتسب فقط، بل تُضبط.",
+  lede:"أحوّل عمليات الرواتب المعقدة إلى عمليات مالية دقيقة ومنضبطة وموثوقة، بدءًا من بيانات الحضور والرواتب وصولًا إلى المطابقة المالية والامتثال لقانون العمل المصري.",
   cta_mail:"تواصل معي", cta_wa:"واتساب",
   orb_t:"الرواتب على نطاق واسع", orb_cap:"إدارة الرواتب الشهرية لقوة عاملة كبيرة",
-  st1_t:"الرواتب على نطاق واسع", st1:"إدارة رواتب قوة عاملة كبيرة",
-  st2_t:"أكثر من 5 سنوات", st2:"خبرة في الموارد البشرية",
-  st3_t:"تدريب متخصص", st3:"الموارد البشرية والرواتب وقانون العمل",
-  how_h:"الدقة عبر أربع مراحل",
-  how_p:"تمرّ كل دورة رواتب بالمسار المنضبط نفسه، مدعومًا بسجلّ موثّق في الحدّ من أخطاء الرواتب عبر التدقيق والمطابقة المنهجيين.",
-  s1_t:"تجميع البيانات", s1_d:"جمع بيانات الحضور والعمل الإضافي والبدلات وتجهيزها كمدخلات دقيقة.",
-  s2_t:"الاحتساب", s2_d:"احتساب الرواتب والخصومات واشتراكات التأمينات الاجتماعية.",
-  s3_t:"التدقيق والمطابقة", s3_d:"مراجعة كل راتب للتأكد من دقته وتوافقه مع قانون العمل وعدالة الأجور داخل المنشأة.",
-  s4_t:"التقارير", s4_d:"إعداد تقارير الرواتب وعدد الموظفين والحضور بصيغة تدعم قرارات الإدارة.",
-  exp_h:"الخبرات المهنية", exp_p:"من مدخلات الحضور إلى إدارة الرواتب الشهرية بالكامل.",
+  st1_t:"500 موظف", st1:"عملية رواتب شهرية أتولى إدارتها",
+  st2_t:"3.25 مليون جنيه", st2:"قيمة الرواتب الشهرية التي أعالجها",
+  st3_t:"أكثر من 5 سنوات", st3:"خبرة في الموارد البشرية والرواتب",
+  how_h:"ذكاء الرواتب",
+  how_p:"أربعة تحديات تواجهها كل دورة رواتب، وكيف أضبط كلًّا منها.",
+  s1_t:"سلامة البيانات", s1_d:"تحويل بيانات الحضور والعمل الإضافي والبدلات إلى بيانات دقيقة قابلة للمراجعة.",
+  s2_t:"الدقة المالية", s2_d:"احتساب الأجور والخصومات والتأمينات والتحقق منها.",
+  s3_t:"الرقابة على الرواتب", s3_d:"اكتشاف التناقضات ومراجعة الفروقات قبل اعتماد دورة الرواتب.",
+  s4_t:"رؤية للإدارة", s4_d:"تحويل بيانات الرواتب إلى تقارير تفسّر التكلفة وتدعم القرار.",
+  cx_h:"التعقيد الكامن وراء الرواتب",
+  cx_p:"حجم وتشعّب العملية التي أتحمل مسؤوليتها كل شهر.",
+  cx_1:"عمليات رواتب لقوة عاملة كبيرة", cx_2:"متغيرات رواتب متعددة وهياكل أجور مختلفة", cx_3:"مطابقة الحضور والعمل الإضافي", cx_4:"الخصومات النظامية والتأمينات الاجتماعية", cx_5:"التحقق المالي الشهري وإعداد التقارير",
+  exp_h:"الخبرات المهنية", exp_p:"من دعم الرواتب إلى إدارة دورة الرواتب الشهرية بالكامل.",
   cur:"حاليًا",
   j1_when:"يناير 2024 – حتى الآن", j1_role:"أخصائي رواتب وموارد بشرية",
-  j1_1:"إدارة دورة الرواتب الشهرية بالكامل لقوة عاملة كبيرة، بما يشمل احتساب الرواتب والعمل الإضافي والخصومات والبدلات ومدخلات الحضور.",
-  j1_2:"تعزيز إجراءات التدقيق والمطابقة لضمان دقة كل دورة رواتب.",
-  j1_3:"مراجعة نسب اشتراكات التأمينات الاجتماعية والخصومات، والتحقق من دقتها ومطابقتها للأنظمة.",
-  j1_4:"تدقيق رواتب الموظفين في كل دورة للتأكد من دقتها وامتثالها لقانون العمل وعدالة الأجور داخل الشركة.",
-  j1_5:"تحليل بيانات الرواتب ومؤشرات الموارد البشرية، وإعداد تقارير الرواتب والعدد الوظيفي والحضور للإدارة.",
-  j1_6:"التنسيق مع الإدارة بشأن مراجعات الرواتب والتعديلات والموافقات الداخلية.",
-  j1_7:"دعم أنشطة التوظيف، ومنها تخطيط القوى العاملة والفرز والمقابلات والتعيين.",
-  j2_when:"يناير 2022 – يناير 2024", j2_role:"أخصائي موارد بشرية (مدخلات الرواتب والحضور)",
-  j2_1:"التعامل مع مدخلات الرواتب الشهرية وبيانات الحضور وتقارير الموارد البشرية.",
+  j1_intro:"مسؤول عن سلامة دورة الرواتب الشهرية، بربط بيانات القوى العاملة وسجلات الحضور ومكونات الأجر والخصومات النظامية والتحقق المالي في عملية رواتب واحدة منضبطة.",
+  j1_1:"إدارة دورة الرواتب الشهرية بالكامل لقوة عاملة كبيرة: الرواتب والعمل الإضافي والخصومات والبدلات وبيانات الحضور.",
+  j1_2:"تدقيق ومطابقة كل دورة، بما يشمل نسب التأمينات الاجتماعية والامتثال لقانون العمل وعدالة الأجور داخل الشركة.",
+  j1_5:"إعداد تقارير الرواتب والعدد الوظيفي والحضور التي تعتمد عليها الإدارة في فهم التكلفة واتخاذ القرار.",
+  j1_6:"التنسيق مع الإدارة بشأن مراجعات الرواتب والتعديلات والموافقات، ودعم التوظيف وتخطيط القوى العاملة.",
+  j2_when:"يناير 2022 – يناير 2024", j2_role:"أخصائي موارد بشرية (الرواتب والحضور)",
+  j2_1:"دعم احتساب الرواتب الشهرية ومتابعة الحضور وإعداد تقارير الموارد البشرية.",
   j2_2:"إعداد عقود العمل وفق أحكام قانون العمل.",
   j2_3:"الاحتفاظ بملفات الموظفين وسجلات الموارد البشرية وقواعد بياناتها.",
   j2_4:"إدارة دورة التوظيف كاملة: الإعلان عن الوظيفة، والفرز، والمقابلات، والتعيين.",
@@ -676,10 +771,25 @@ const AR = {
   j3_2:"إدارة الحضور عبر نظام البصمة، وإصدار تقارير الحضور اليومية.",
   j3_3:"التعامل مع مكتب العمل وجهات التأمينات الاجتماعية والتأمين الطبي.",
   j3_4:"الاحتفاظ بسجلات الموظفين ودعم عمليات التوظيف والتعيين.",
+  sy_h:"أنظمة وأتمتة الموارد البشرية",
+  sy_p:"لا أكتفي بإدارة عمليات الموارد البشرية، بل أبني أنظمة تجعلها تعمل بشكل أفضل.",
+  l_ch:"التحدي", l_so:"الحل", l_im:"الأثر", l_te:"التقنية",
+  p1_t:"نظام إدارة الإجازات الرقمي", p1_tag:"أتمتة العمليات",
+  p1_ch:"كانت طلبات الإجازات وموافقاتها تتم ورقيًا.",
+  p1_so:"تطبيق على الهاتف يقدّم فيه الموظف طلب الإجازة ويتابع الموافقات.",
+  p1_im:"استبدال النماذج الورقية بدورة رقمية تتيح تتبع كل طلب بوضوح.",
+  p1_te:"تطبيق للهاتف المحمول",
+  p2_t:"نظام الخصومات والجزاءات اليومية", p2_tag:"رقمنة عمليات الموارد البشرية",
+  p2_ch:"كانت الخصومات والجزاءات والتحميلات اليومية تُسجَّل بطرق متفرقة.",
+  p2_so:"تطبيق يسجّل هذه المعاملات ويراجعها ويتابعها في مكان واحد.",
+  p2_im:"تحوّلت الإجراءات المتفرقة إلى سجل رقمي واحد أسهل في المراجعة قبل الرواتب.",
+  p2_te:"تطبيق",
+  bp_h:"ما وراء الرواتب: نحو الأنظمة",
+  bp_1:"أدوات إكسل لإدارة بيانات الموظفين والرواتب ومراجعتها", bp_2:"تحسين طرق تجميع بيانات الرواتب والتحقق منها", bp_3:"تقارير إدارية وتحليل بيانات القوى العاملة", bp_4:"الربط بين عمليات الموارد البشرية وأنظمة الرواتب وإجراءات العمل",
   sk_h:"القدرات المهنية",
   sk1_h:"الرواتب", sk1_1:"معالجة الرواتب واحتسابها", sk1_2:"العمل الإضافي والخصومات والبدلات", sk1_3:"مطابقة الرواتب والتدقيق عليها", sk1_4:"تقارير الرواتب والعدد الوظيفي",
   sk2_h:"الامتثال", sk2_1:"قانون العمل المصري", sk2_2:"اشتراكات وخصومات التأمينات الاجتماعية", sk2_3:"التعامل مع مكتب العمل وجهات التأمين", sk2_4:"الحضور وإدارة الوقت",
-  sk3_h:"إكسل المتقدم",
+  sk3_h:"إكسل المتقدم", sk3_p:"إكسل أداتي اليومية في العمل. أبني وأصون ملفات تجمع بيانات الحضور والعمل الإضافي ومكونات الأجر، وأتحقق منها بدوال البحث والمنطق الشرطي، وألخّصها في تقارير بالجداول المحورية وفحوصات آلية تجعل مراجعة الرواتب أسرع وأكثر موثوقية.",
   sk4_h:"مجالات الموارد البشرية", sk4_1:"الاستقطاب والاختيار", sk4_2:"تخطيط القوى العاملة", sk4_3:"سجلات الموظفين وشؤون الأفراد", sk4_4:"أنظمة تخطيط موارد المؤسسات (ERP) للرواتب والموارد البشرية", sk4_5:"برامج الحضور وإدارة الوقت",
   creds_h:"التعليم والتدريب",
   ed_h:"التعليم", ed_1:"بكالوريوس آداب، قسم اللغة الإنجليزية", uni:"جامعة أسيوط",
@@ -697,7 +807,7 @@ function setLang(l){
   document.documentElement.dir = rtl ? 'rtl' : 'ltr';
   nodes.forEach(n => { const k = n.dataset.i18n; n.innerHTML = (rtl && AR[k]) ? AR[k] : n.dataset.en; });
   document.getElementById('langBtn').textContent = rtl ? 'English' : 'العربية';
-  document.title = rtl ? 'أحمد حامد | أخصائي رواتب وموارد بشرية، القاهرة' : 'Ahmed Hamed | Payroll & HR Specialist, Cairo';
+  document.title = rtl ? 'أحمد حامد | عمليات الرواتب والرقابة عليها، القاهرة' : 'Ahmed Hamed | Payroll Operations & Control, Cairo';
   try{ localStorage.setItem('lang', l); }catch(e){}
   if(window.__resizeOrbit) window.__resizeOrbit();
 }
@@ -887,7 +997,7 @@ if(reduce) addEventListener('scroll', () => drawStars(0), {passive:true});
 initStars(); sizeOrbit();
 if(reduce){ drawStars(0); drawOrbit(0, 0); } else requestAnimationFrame(frame);
 
-/* ================= REVEAL + COUNTERS ================= */
+/* ================= REVEAL ================= */
 const revealEls = document.querySelectorAll('.reveal');
 if(reduce || !('IntersectionObserver' in window)){
   revealEls.forEach(el => el.classList.add('in'));
@@ -895,23 +1005,50 @@ if(reduce || !('IntersectionObserver' in window)){
   const io = new IntersectionObserver(es => es.forEach(e => { if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); } }), {rootMargin:'0px 0px -6% 0px', threshold:.1});
   revealEls.forEach(el => io.observe(el));
 }
-(function(){
-  const els = [...document.querySelectorAll('[data-count]')];
-  if(!els.length || reduce || !('IntersectionObserver' in window)) return;
-  const finals = els.map(el => el.textContent);
-  els.forEach(el => { el.textContent = '0' + (el.dataset.suffix || ''); });
-  const io = new IntersectionObserver(es => es.forEach(e => {
-    if(!e.isIntersecting) return;
-    const el = e.target, idx = els.indexOf(el); io.unobserve(el);
-    const target = parseFloat(el.dataset.count), suf = el.dataset.suffix || '', start = performance.now();
-    (function tick(now){
-      const p = Math.min((now - start) / 1600, 1);
-      el.textContent = Math.round(target * ease(p)) + suf;
-      if(p < 1) requestAnimationFrame(tick); else el.textContent = finals[idx];
-    })(start);
-  }), {threshold:.6});
-  els.forEach(el => io.observe(el));
-})();
+
+/* ================= PHONE GALLERIES ================= */
+document.querySelectorAll('[data-phone]').forEach(function(ph){
+  var track = ph.querySelector('.slides'), screen = ph.querySelector('.screen'), dotsEl = ph.querySelector('.dots'), i = 0, timer = null, sx = null;
+  function list(){ return [].slice.call(track.querySelectorAll('img')); }
+  function ok(im){ return im.complete && im.naturalWidth > 0; }
+  function go(k){
+    var n = list().length; if(!n) return;
+    i = (k + n) % n;
+    track.style.transform = 'translateX(' + (-100 * i) + '%)';
+    [].forEach.call(dotsEl.children, function(d, j){ d.setAttribute('aria-current', String(j === i)); });
+  }
+  function stop(){ clearInterval(timer); }
+  function play(){ stop(); if(reduce || list().length < 2) return; timer = setInterval(function(){ go(i + 1); }, 3800); }
+  function build(){
+    var n = list().length;
+    ph.hidden = !list().some(ok);
+    dotsEl.innerHTML = '';
+    if(n > 1) for(var k = 0; k < n; k++){
+      (function(k){
+        var b = document.createElement('button');
+        b.type = 'button'; b.setAttribute('aria-label', 'Screen ' + (k + 1));
+        b.addEventListener('click', function(){ go(k); play(); });
+        dotsEl.appendChild(b);
+      })(k);
+    }
+    go(Math.min(i, Math.max(n - 1, 0)));
+    play();
+  }
+  list().forEach(function(im){
+    if(im.complete && im.naturalWidth === 0){ im.remove(); return; }
+    im.addEventListener('load', build);
+    im.addEventListener('error', function(){ im.remove(); build(); }, {once:true});
+  });
+  build();
+  screen.addEventListener('pointerdown', function(e){ sx = e.clientX; stop(); });
+  screen.addEventListener('pointerup', function(e){
+    if(sx !== null){ var dx = e.clientX - sx; if(Math.abs(dx) > 35) go(i + (dx < 0 ? 1 : -1)); }
+    sx = null; play();
+  });
+  screen.addEventListener('pointercancel', function(){ sx = null; play(); });
+  ph.addEventListener('mouseenter', stop);
+  ph.addEventListener('mouseleave', play);
+});
 
 /* ================= BOOT ================= */
 try{ if(localStorage.getItem('lang') === 'ar') setLang('ar'); }catch(e){}
